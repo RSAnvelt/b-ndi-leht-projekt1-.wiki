@@ -17,4 +17,4 @@
 # Projekti teekond:
 ***
 ### Alustasime sellega, et arutasime, kuidas leht umbes ülesehitatud on ja tegime tahvlile joonised.
-### Seejärel suundusime Figmasse link: https://www.figma.com/design/nTpcvD8kkP8YWahdq5S2g3/Maneskin-projekt?t=mPRCJaasLpAtIkd1-0
+### Seejärel suundusime Figmasse ==> link: https://www.figma.com/design/nTpcvD8kkP8YWahdq5S2g3/Maneskin-projekt?t=mPRCJaasLpAtIkd1-0
